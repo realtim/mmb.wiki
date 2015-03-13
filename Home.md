@@ -12,9 +12,9 @@
 * [[Авторы|Авторы]]
 
 ### Всякое
-[Библиотека генерации растровых картинок с QR-кодом](http://fukuchi.org/works/qrencode/index.html.en)  
-[Про генерацию QR-кода прямо в LaTeX](http://mydebianblog.blogspot.com/2011/09/qr-code-latex-qr-code-generator-in.html)
-[[Протокол Skype конференции 12.марта 2015|Протокол Skype конференции 12.марта 2015]]
+* [Библиотека генерации растровых картинок с QR-кодом](http://fukuchi.org/works/qrencode/index.html.en)  
+* [Про генерацию QR-кода прямо в LaTeX](http://mydebianblog.blogspot.com/2011/09/qr-code-latex-qr-code-generator-in.html)
+* [[Протокол Skype конференции 12.марта 2015|Протокол Skype конференции 12.марта 2015]]
 
 
 
